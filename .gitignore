@@ -15,3 +15,6 @@ npm-debug.log*
 
 # Montaigne research bundles
 .montaigne/research/
+
+# Claude Code: personal settings of this machine
+.claude/settings.local.json
