@@ -1,0 +1,184 @@
+# Leggo Ergo Sum — editorial calendar, read and written by Montaigne.
+# Data model: https://github.com/sasadangelo/montaigne/blob/main/references/roadmap.md
+
+- id: leggere-non-e-accumulare-ma-trasformarsi
+  title: "Leggere non è accumulare, è trasformarsi"
+  status: published
+  category: "Filosofia"
+  scheduled: 2025-06-07
+  slug: leggere-non-e-accumulare-ma-trasformarsi
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: riflessioni-sul-tempo
+  title: "Riflessione sul Tempo"
+  status: published
+  category: "Filosofia"
+  scheduled: 2025-06-07
+  slug: riflessioni-sul-tempo
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: desideri-nustrono-consumano
+  title: "Desideri che nutrono, desideri che consumano"
+  status: published
+  category: "Filosofia"
+  scheduled: 2025-06-08
+  slug: desideri-nustrono-consumano
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: ego-nemico
+  title: "L'ego è il nemico"
+  status: published
+  category: "Self Help"
+  scheduled: 2025-06-09
+  slug: ego-nemico
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: memoria-immaginazione
+  title: "Memoria e immaginazione: alleate o tiranni?"
+  status: published
+  category: "Filosofia"
+  scheduled: 2025-06-08
+  slug: memoria-immaginazione
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: amicizia
+  title: "Quel che si dice agli amici, e quel che si tace"
+  status: published
+  category: "Filosofia"
+  scheduled: 2025-06-16
+  slug: amicizia
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: sorprendere-invece-reagire
+  title: "Distinguere, scegliere, cambiare: una pratica quotidiana"
+  status: published
+  category: "Filosofia"
+  scheduled: 2025-06-17
+  slug: sorprendere-invece-reagire
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: arte-di-scegliere-cambiare
+  title: "Sorprendere invece di reagire"
+  status: published
+  category: "Religione"
+  scheduled: 2025-06-21
+  slug: arte-di-scegliere-cambiare
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: proveri-spirito
+  title: "Liberi di non essere perfetti"
+  status: published
+  category: "Religione"
+  scheduled: 2025-07-14
+  slug: proveri-spirito
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: arte-investire
+  title: "L’arte di investire: lezioni di una vita"
+  status: published
+  category: "Economia"
+  scheduled: 2025-08-10
+  slug: arte-investire
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: quando-logica-incontra-emozione
+  title: "Quando la logica incontra l’emozione (e perde qualche colpo)"
+  status: published
+  category: "Filosofia"
+  scheduled: 2026-03-26
+  slug: quando-logica-incontra-emozione
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: sette-morti-evelyn-hardcastle
+  title: "Le 7 morti di Evelyn Hardcastle"
+  status: published
+  category: "Narrativa"
+  scheduled: 2026-08-24
+  slug: sette-morti-evelyn-hardcastle
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+
+- id: dieci-piccoli-indiani
+  title: "10 piccoli indiani (E poi non ne rimase nessuno)"
+  status: published
+  category: "Narrativa"
+  scheduled: 2026-08-31
+  slug: dieci-piccoli-indiani
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false

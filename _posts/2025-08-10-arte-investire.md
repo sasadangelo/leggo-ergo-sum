@@ -73,7 +73,7 @@ Analizzando indici come l’S&P 500 emerge un dato chiaro: con un orizzonte di 3
 Ad esempio, il grafico qui sotto mostra il rendimento annualizzato dell’S&P 500 (che rappresenta le maggiori aziende americane) su periodi di 20 anni, calcolato anno per anno. In nessun caso il rendimento è stato negativo: il minimo è stato circa il 4% annuo, il massimo intorno al 14% annuo.
 Questo semplice dato dimostra come investire sull’intero mercato azionario e mantenere l’investimento a lungo termine resti una delle strategie più efficaci e sicure per far crescere il proprio capitale.
 
-![Ritorno sull'Investimento dell'Indice S&P](/assets/img/sp-return.png)
+![Ritorno sull'Investimento dell'Indice S&P]({{ "/assets/img/sp-return.png" | relative_url }})
 ### 9. Diversificare per dormire tranquilli
 
 Le azioni sono redditizie sul lungo periodo, ma la volatilità può mettere a dura prova le emozioni. Una asset allocation bilanciata — ad esempio 40% azioni e 60% obbligazioni — aiuta a gestire il rischio. Nei periodi di alta inflazione può avere senso aggiungere oro o altre materie prime.

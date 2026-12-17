@@ -12,3 +12,6 @@ codekit-config.json
 Gemfile.lock
 node_modules
 npm-debug.log*
+
+# Montaigne research bundles
+.montaigne/research/

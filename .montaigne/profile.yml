@@ -1,0 +1,91 @@
+# Montaigne blog profile.
+#
+# Written by /montaigne:onboarding into .montaigne/profile.yml of the blog's
+# repository, and read by every Montaigne skill and script. Edit it by hand or
+# run the onboarding again to change it. Paths are relative to the repository.
+
+version: 1
+
+blog:
+  title: "Leggo Ergo Sum"               # the blog's name
+  url: "https://sasadangelo.github.io/leggo-ergo-sum"   # public URL, no trailing slash
+  description: "Recensioni, opinioni e lezioni dai libri che leggo."
+  language: it                          # language posts are written in (ISO 639-1)
+  audience: "Appassionati di libri che cercano recensioni e analisi approfondite: narrativa (soprattutto gialli), filosofia, spiritualità e crescita personale."
+
+author:
+  name: "Salvatore D'Angelo"
+  bio: >
+    Programmatore professionista in una grande azienda americana e lettore
+    appassionato: legge di tutto, torna più volte sugli autori che lo hanno
+    segnato e scrive per fissare le idee che i libri gli lasciano. Dipinge,
+    disegna, gioca a scacchi e corre.
+  expertise:                            # topics the author knows first-hand
+    - "Filosofia stoica ed epicurea come pratica quotidiana (Seneca, Epicuro)"
+    - "Gialli e romanzi a enigma (Agatha Christie, Stuart Turton)"
+    - "Crescita personale e psicologia del comportamento (Ryan Holiday, Robert Greene)"
+    - "Il Vangelo letto come guida alla vita di tutti i giorni"
+    - "Investimenti personali di lungo periodo, da risparmiatore"
+
+platform:
+  name: jekyll                          # supported: jekyll
+  permalink: /:categories/:title/       # the posts' permalink pattern, copied from _config.yml (see PLATFORM.md, "Post URL")
+  posts_dir: _posts                     # published posts
+  drafts_dir: _drafts                   # drafts
+  images_dir: assets/img                # hero images and diagrams
+  image_attributes: ""                  # markup after a full-width image, e.g. {:width="760" height="400" .responsive_img}
+  roadmap: _data/roadmap.yml            # the editorial calendar (created if missing)
+  series_key: ""                        # front matter key that groups posts in a series; "" if none
+  series_index: ""                      # optional file that lists the series, e.g. _data/post_sidebar.yml
+
+categories:                             # the only values allowed in a post's categories
+  - "Filosofia"
+  - "Narrativa"
+  - "Religione"
+  - "Self Help"
+  - "Economia"
+
+style:
+  guide: .montaigne/style.md            # voice, tone, structure, front matter, post template
+  reference: .montaigne/style-reference.md   # optional annotated examples from the posts
+  # Text that ends every post. Copied word for word, except <placeholders> in angle
+  # brackets, which the writer fills in for each post (e.g. <book title>). Leave
+  # empty for none.
+  closing_block: |
+    *Riflessione ispirata dalla lettura <di/de/del/della> <titolo del libro> di <autore>.*
+
+    <div class="notice--info" markdown="1">
+    **Nota sulla scrittura.** Per questo articolo mi sono avvalso di uno strumento di intelligenza artificiale per la parte puramente compilativa. L'organizzazione dei materiali, la ricostruzione di trama e personaggi, idee, opinioni, interpretazioni e giudizi che leggete restano invece interamente miei.
+    </div>
+
+editorial_plan: ""                      # optional strategy document, e.g. docs/editorial-plan.md
+
+illustrations:
+  hero: photo                           # svg: the illustrator draws the hero; photo: the author provides it (a photo, a book cover); none
+  width: 760                            # width in px of the blog's content column
+  hero_height: 400
+  palette: default                      # "default" or a list of hex colours, primary first
+
+research:
+  dir: .montaigne/research              # research bundles (add it to .gitignore)
+
+# Distribution channels. Only channels with enabled: true are offered by the
+# social skill and counted as missing by the calendar. The roadmap keeps a
+# distributed flag for every channel listed here.
+channels:
+  medium:
+    enabled: false
+    username: ""                        # Medium username without @, for importing articles
+    mirror: false                       # true: publish on the blog, then mirror on Medium (Jekyll plugin)
+  substack:
+    enabled: false
+    url: ""                             # e.g. https://myblog.substack.com
+  twitter:
+    enabled: false
+    handle: ""                          # X handle without @
+  linkedin:
+    enabled: false
+  instagram:
+    enabled: false
+  facebook:
+    enabled: false

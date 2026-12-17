@@ -32,5 +32,11 @@ Ci sono autori che leggo e rileggo, ai quali ritorno più volte: le loro parole 
 
 ## Economia
 
-[Come guadagnare in Borsa]((https://www.amazon.it/guadagnare-Tecniche-strumenti-fondamentali-investire/dp/8871879333)) - [Mie Riflessioni](../tags/#investire)
+[Come guadagnare in Borsa](https://www.amazon.it/guadagnare-Tecniche-strumenti-fondamentali-investire/dp/8871879333) - [Mie Riflessioni](../tags/#investire)
 È un libro che forse oggi non consiglierei di acquistare ma è stato il libro che mi ha insegnato i primi rudimenti di economia. È un libro un po' tecnico, forse un po' datato ma che espone principi base dell'investimento e poi dedica ampio spazio alle due grandi aree dell'investimento: Analisi Tecnica e Value Investing.
+
+## Narrativa
+
+[Le 7 morti di Evelyn Hardcastle](https://www.amazon.it/s?k=Le+7+morti+di+Evelyn+Hardcastle+Stuart+Turton) - [Stuart Turton](../tags/#stuartturton) - [Mie Riflessioni](../narrativa/sette-morti-evelyn-hardcastle/)
+
+[Dieci piccoli indiani (E poi non rimase nessuno)](https://www.amazon.it/s?k=E+poi+non+rimase+nessuno+Agatha+Christie) - [Agatha Christie](../tags/#agathachristie) - [Mie Riflessioni](../narrativa/dieci-piccoli-indiani/)

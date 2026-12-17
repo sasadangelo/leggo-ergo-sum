@@ -23,7 +23,7 @@ locale: it-it
 title: "Leggo Ergo Sum"
 description: "Appunti e riflessioni dalle mie letture."
 baseurl: "leggo-ergo-sum"
-url: https://sasadange.github.io
+url: https://sasadangelo.github.io
 logo: /assets/img/logo-mini.png # path of site logo, e.g. "/images/logo.png"
 date_format: "%B %-d, %Y"
 read_time: # reading time estimates, e.g. true
